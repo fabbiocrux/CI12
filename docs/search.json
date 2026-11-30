@@ -32,7 +32,7 @@
     "href": "index.html#td1-visualization-of-scientific-landscapes",
     "title": "Research, Innovation & Development",
     "section": "TD1: Visualization of Scientific Landscapes",
-    "text": "TD1: Visualization of Scientific Landscapes\n\nTD1 Presentation\n\n\n\nStep 1: Web Of Science\n\n\n\nStep 2: VosViewer\n\n\n\n\nStep 3: VosViewer for Patents\n\n\n\n\nStep 4: OpenAlex"
+    "text": "TD1: Visualization of Scientific Landscapes\n\nTD1 Presentation\n\n\n\nStep 1: Open Alex\n\n\n\n\nStep 2: VosViewer"
   },
   {
     "objectID": "01-introduction/index.html#disclaimer",
@@ -88,30 +88,6 @@
     "title": "What is Scientific Research  for Innovation Management?",
     "section": "People",
     "text": "People",
-    "crumbs": [
-      "Home",
-      "Act I: Bibliometric Analysis",
-      "CM1: Introduction to Scientific Research"
-    ]
-  },
-  {
-    "objectID": "01-introduction/index.html#fabio-a.-cruz-sanchez",
-    "href": "01-introduction/index.html#fabio-a.-cruz-sanchez",
-    "title": "What is Scientific Research  for Innovation Management?",
-    "section": "Fabio A. Cruz Sanchez",
-    "text": "Fabio A. Cruz Sanchez",
-    "crumbs": [
-      "Home",
-      "Act I: Bibliometric Analysis",
-      "CM1: Introduction to Scientific Research"
-    ]
-  },
-  {
-    "objectID": "01-introduction/index.html#pedagogy-and-recherche-perspectives",
-    "href": "01-introduction/index.html#pedagogy-and-recherche-perspectives",
-    "title": "What is Scientific Research  for Innovation Management?",
-    "section": "Pedagogy and Recherche Perspectives",
-    "text": "Pedagogy and Recherche Perspectives",
     "crumbs": [
       "Home",
       "Act I: Bibliometric Analysis",
@@ -1395,18 +1371,6 @@
       "Home",
       "Act I: Bibliometric Analysis",
       "TD1: VOSviewer -- Visualization of Research Landscape"
-    ]
-  },
-  {
-    "objectID": "01-introduction/index.html#what-are-the-difference-between-engineering-and-research-in-innovation-1",
-    "href": "01-introduction/index.html#what-are-the-difference-between-engineering-and-research-in-innovation-1",
-    "title": "What is Scientific Research  for Innovation Management?",
-    "section": "What are the difference between  Engineering and Research (in Innovation) ?",
-    "text": "What are the difference between  Engineering and Research (in Innovation) ?",
-    "crumbs": [
-      "Home",
-      "Act I: Bibliometric Analysis",
-      "CM1: Introduction to Scientific Research"
     ]
   }
 ]
