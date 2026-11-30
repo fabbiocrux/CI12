@@ -75,7 +75,7 @@ This course includes a course in presences and a writing workshop of a first sci
 
 ```
 
-
+<!-- 
 # Act II: Literature review
 
 
@@ -107,4 +107,4 @@ This course includes a course in presences and a writing workshop of a first sci
 <iframe class="slide-deck" src="02-literature/01-bibliometrix.html" width="100%"
     height="500"></iframe>
 
-```
+``` -->
