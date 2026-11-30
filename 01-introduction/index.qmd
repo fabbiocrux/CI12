@@ -123,19 +123,29 @@ Note finale = $Moyenne$
 
 
 
-### What are the difference between <br> Engineering and Research (*in Innovation*) ? 
+### What are the difference between <br> Engineering and Research (*in Innovation*) ? {.scrollable}
 
 :::{layout-ncol="2"}
 
 :::{}
-**Problematics in Engineering**
+**Problematic in Engineering**
 
+![Arthur Smouts](figures/ensgsi/smouts2024-01.png){#fig-id fig-alt="alt"}
+
+![Engineering Mission](figures/ensgsi/smouts2024-02.png){#fig-id fig-alt="alt"}
 
 :::
 
 :::{}
 
 **Problematics in Research**
+
+---
+
+![Arthur Smouths research](figures/ensgsi/smouts2024-03.png){#fig-id fig-alt="alt"}
+
+
+
 
 :::
 
