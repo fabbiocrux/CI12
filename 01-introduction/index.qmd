@@ -100,7 +100,9 @@ Note finale = $Moyenne$
 
 ![](figures/People.jpg)
 
-## Fabio A. Cruz Sanchez
+
+
+<!-- ## Fabio A. Cruz Sanchez
 
 :::{layout="[30, 60]" layout-valign="center"}
 
@@ -108,7 +110,7 @@ Note finale = $Moyenne$
 
 ![](figures/Green-fablab-2.jpg)
 
-:::
+::: -->
 
 
 
@@ -117,16 +119,27 @@ Note finale = $Moyenne$
 
 # Introduction to the Scientific Research
 
-## Pedagogy and Recherche Perspectives
-
-::: {layout="[50,50]" layout-align="center"}
-![](figures/Learning.jpg)
-
-![](figures/Recherche-00.png)
-:::
-
 ## What are the difference between <br> Engineering and Research (*in Innovation*) ? {.center}
 
+
+
+### What are the difference between <br> Engineering and Research (*in Innovation*) ? 
+
+:::{layout-ncol="2"}
+
+:::{}
+**Problematics in Engineering**
+
+
+:::
+
+:::{}
+
+**Problematics in Research**
+
+:::
+
+:::
 
 
 ## Engineering vs Research (*in Innovation*)
