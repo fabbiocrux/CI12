@@ -130,9 +130,9 @@ Note finale = $Moyenne$
 :::{}
 **Problematic in Engineering**
 
-![Arthur Smouts](figures/ensgsi/smouts2024-01.png){#fig-id fig-alt="alt"}
+![Arthur Smouts](figures/smouts2024-01.png){#fig-id fig-alt="alt"}
 
-![Engineering Mission](figures/ensgsi/smouts2024-02.png){#fig-id fig-alt="alt"}
+![Engineering Mission](figures/smouts2024-02.png){#fig-id fig-alt="alt"}
 
 :::
 
@@ -142,7 +142,7 @@ Note finale = $Moyenne$
 
 ---
 
-![Arthur Smouths research](figures/ensgsi/smouts2024-03.png){#fig-id fig-alt="alt"}
+![Arthur Smouths research](figures/smouts2024-03.png){#fig-id fig-alt="alt"}
 
 
 
