@@ -82,11 +82,31 @@ Structure of the search equation:
 - Institutions
 
 
-![](figures/openalex/OA-05.png)
+
 :::
 
 :::{}
-![](figures/openalex/OA-04.png)
+![](figures/openalex/2026/01.png)
+:::
+:::
+
+
+## Interface on OpenAlex: Panels
+
+:::{layout="[40, 60]" layout-valign="top"}
+:::{}
+
+**Panels:**
+
+- Search bar
+- Facets
+- Filters bar
+- Results
+
+:::
+
+:::{}
+![](figures/openalex/2026/02.png)
 :::
 :::
 
@@ -99,29 +119,89 @@ Structure of the search equation:
 
 Currently 47 filters are available. 
 
-![](figures/openalex/OA-07.png)
+![](figures/openalex/2026/07.png)
 :::
 
 :::{}
-![](figures/openalex/OA-06.png)
+![](figures/openalex/2026/06.png)
 :::
 :::
 
-## Works on OpenAlex
+## Details of each scientific document 
 
-:::{layout="[50, 50]" layout-valign="top"}
+
+The metadata of each work can be identified
+
+
+![](figures/openalex/2026/08.png){width="85%" fig-align="center"}
+
+
+
+## Connecting of OpenAlex with VosViewer (via API)
+
+
+:::{layout="[40, 60]" layout-valign="top"}
+:::{}
+1. Register with the University email (`@univ-lorraine.fr`)
+2. Establish an `API`
+
+
+![](figures/openalex/2026/04.png)
+:::
+
+:::{}
+![](figures/openalex/2026/05.png)
+:::
+:::
+
+## Go to VOSviewer to connect with OpenAlex (via API)
+
+
+:::{layout="[30, 70]" layout-valign="top"}
 :::{}
 
-Each work can be identified
-
-![](figures/openalex/OA-04.png)
+1. Open VOSviewer
+2. `Create`> `Map based on Bibliographic data`
 :::
 
 :::{}
-![](figures/openalex/OA-08.png)
+![](figures/openalex/2026/09.png)
 :::
 :::
 
+
+## Go to VOSviewer to connect with OpenAlex (via API)
+
+
+:::{layout="[30, 70]" layout-valign="top"}
+:::{}
+
+1. `Download data through API`
+:::
+
+:::{}
+![](figures/openalex/2026/10.png)
+:::
+:::
+
+
+## Go to VOSviewer to connect with OpenAlex (via API)
+
+
+:::{layout="[40, 60]" layout-valign="top"}
+:::{}
+
+1. `Insert your API` 
+1. `Insert search` 
+1. Load the data on VOSviewer
+
+![](figures/openalex/2026/12.png)
+:::
+
+:::{}
+![](figures/openalex/2026/11.png)
+:::
+:::
 
 
 ## [Option 1] Connecting of OpenAlex with VosViewer (via API)

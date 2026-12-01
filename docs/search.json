@@ -1372,5 +1372,117 @@
       "Act I: Bibliometric Analysis",
       "TD1: VOSviewer -- Visualization of Research Landscape"
     ]
+  },
+  {
+    "objectID": "01-introduction/02-openalex.html#interface-on-openalex-1",
+    "href": "01-introduction/02-openalex.html#interface-on-openalex-1",
+    "title": "Tutorials OpenAlex",
+    "section": "Interface on OpenAlex",
+    "text": "Interface on OpenAlex\n\n\n\nType of search:\n\nWorks\nAuthors\nSources\nInstitutions"
+  },
+  {
+    "objectID": "01-introduction/02-openalex.html#interface-on-openalex-panels",
+    "href": "01-introduction/02-openalex.html#interface-on-openalex-panels",
+    "title": "Tutorials OpenAlex",
+    "section": "Interface on OpenAlex: Panels",
+    "text": "Interface on OpenAlex: Panels\n\n\n\nPanels:\n\nSearch bar\nFacets\nFilters bar\nResults"
+  },
+  {
+    "objectID": "01-introduction/02-openalex.html#details-of-each-works-on-openalex",
+    "href": "01-introduction/02-openalex.html#details-of-each-works-on-openalex",
+    "title": "Tutorials OpenAlex",
+    "section": "Details of each Works on OpenAlex",
+    "text": "Details of each Works on OpenAlex\n\n\n\nEach work can be identified"
+  },
+  {
+    "objectID": "01-introduction/02-openalex.html#details-of-each-scientific-document-works-on-openalex",
+    "href": "01-introduction/02-openalex.html#details-of-each-scientific-document-works-on-openalex",
+    "title": "Tutorials OpenAlex",
+    "section": "Details of each scientific document Works on OpenAlex",
+    "text": "Details of each scientific document Works on OpenAlex\n\n\n\nEach work can be identified"
+  },
+  {
+    "objectID": "01-introduction/02-openalex.html#details-of-each-scientific-document",
+    "href": "01-introduction/02-openalex.html#details-of-each-scientific-document",
+    "title": "Tutorials OpenAlex",
+    "section": "Details of each scientific document",
+    "text": "Details of each scientific document\nThe metadata of each work can be identified"
+  },
+  {
+    "objectID": "01-introduction/02-openalex.html#option-1-connecting-of-openalex-with-vosviewer-via-api-1",
+    "href": "01-introduction/02-openalex.html#option-1-connecting-of-openalex-with-vosviewer-via-api-1",
+    "title": "Tutorials OpenAlex",
+    "section": "[Option 1] Connecting of OpenAlex with VosViewer (via API)",
+    "text": "[Option 1] Connecting of OpenAlex with VosViewer (via API)\n\n\n\n\nUsing the API\nLess than 50000!!\n\n\n\n Source. OpenAlex YT Channel"
+  },
+  {
+    "objectID": "01-introduction/02-openalex.html#connecting-of-openalex-with-vosviewer-via-api",
+    "href": "01-introduction/02-openalex.html#connecting-of-openalex-with-vosviewer-via-api",
+    "title": "Tutorials OpenAlex",
+    "section": "Connecting of OpenAlex with VosViewer (via API)",
+    "text": "Connecting of OpenAlex with VosViewer (via API)\n\n\n\n\nRegister with the University email (@univ-lorraine.fr)\nEstablish an API"
+  },
+  {
+    "objectID": "01-introduction/02-openalex.html#connecting-of-openalex-with-vosviewer-via-api-1",
+    "href": "01-introduction/02-openalex.html#connecting-of-openalex-with-vosviewer-via-api-1",
+    "title": "Tutorials OpenAlex",
+    "section": "Connecting of OpenAlex with VosViewer (via API)",
+    "text": "Connecting of OpenAlex with VosViewer (via API)\n\n\n\n\nRegister with the University email (@univ-lorraine.fr)\nEstablish an API"
+  },
+  {
+    "objectID": "01-introduction/02-openalex.html#go-to-of-openalex-with-vosviewer-via-api",
+    "href": "01-introduction/02-openalex.html#go-to-of-openalex-with-vosviewer-via-api",
+    "title": "Tutorials OpenAlex",
+    "section": "Go to of OpenAlex with VosViewer (via API)",
+    "text": "Go to of OpenAlex with VosViewer (via API)\n\n\n\n\nRegister with the University email (@univ-lorraine.fr)\nEstablish an API"
+  },
+  {
+    "objectID": "01-introduction/02-openalex.html#go-to-vosviewer-to-of-openalex-with-vosviewer-via-api",
+    "href": "01-introduction/02-openalex.html#go-to-vosviewer-to-of-openalex-with-vosviewer-via-api",
+    "title": "Tutorials OpenAlex",
+    "section": "Go to VOSviewer to of OpenAlex with VosViewer (via API)",
+    "text": "Go to VOSviewer to of OpenAlex with VosViewer (via API)\n\n\n\n\nRegister with the University email (@univ-lorraine.fr)\nEstablish an API"
+  },
+  {
+    "objectID": "01-introduction/02-openalex.html#go-to-vosviewer-to-via-api",
+    "href": "01-introduction/02-openalex.html#go-to-vosviewer-to-via-api",
+    "title": "Tutorials OpenAlex",
+    "section": "Go to VOSviewer to (via API)",
+    "text": "Go to VOSviewer to (via API)\n\n\n\n\nRegister with the University email (@univ-lorraine.fr)\nEstablish an API"
+  },
+  {
+    "objectID": "01-introduction/02-openalex.html#go-to-vosviewer-to-connect-with-via-api",
+    "href": "01-introduction/02-openalex.html#go-to-vosviewer-to-connect-with-via-api",
+    "title": "Tutorials OpenAlex",
+    "section": "Go to VOSviewer to connect with (via API)",
+    "text": "Go to VOSviewer to connect with (via API)\n\n\n\n\nRegister with the University email (@univ-lorraine.fr)\nEstablish an API"
+  },
+  {
+    "objectID": "01-introduction/02-openalex.html#go-to-vosviewer-to-connect-with-open-via-api",
+    "href": "01-introduction/02-openalex.html#go-to-vosviewer-to-connect-with-open-via-api",
+    "title": "Tutorials OpenAlex",
+    "section": "Go to VOSviewer to connect with Open (via API)",
+    "text": "Go to VOSviewer to connect with Open (via API)\n\n\n\n\nRegister with the University email (@univ-lorraine.fr)\nEstablish an API"
+  },
+  {
+    "objectID": "01-introduction/02-openalex.html#go-to-vosviewer-to-connect-with-openalex-via-api",
+    "href": "01-introduction/02-openalex.html#go-to-vosviewer-to-connect-with-openalex-via-api",
+    "title": "Tutorials OpenAlex",
+    "section": "Go to VOSviewer to connect with OpenAlex (via API)",
+    "text": "Go to VOSviewer to connect with OpenAlex (via API)\n\n\n\n\nOpen VOSviewer\nCreate&gt; Map based on Bibliographic data"
+  },
+  {
+    "objectID": "01-introduction/02-openalex.html#go-to-vosviewer-to-connect-with-openalex-via-api-1",
+    "href": "01-introduction/02-openalex.html#go-to-vosviewer-to-connect-with-openalex-via-api-1",
+    "title": "Tutorials OpenAlex",
+    "section": "Go to VOSviewer to connect with OpenAlex (via API)",
+    "text": "Go to VOSviewer to connect with OpenAlex (via API)\n\n\n\n\nDownload data through API"
+  },
+  {
+    "objectID": "01-introduction/02-openalex.html#go-to-vosviewer-to-connect-with-openalex-via-api-2",
+    "href": "01-introduction/02-openalex.html#go-to-vosviewer-to-connect-with-openalex-via-api-2",
+    "title": "Tutorials OpenAlex",
+    "section": "Go to VOSviewer to connect with OpenAlex (via API)",
+    "text": "Go to VOSviewer to connect with OpenAlex (via API)\n\n\n\n\nInsert your API\nInsert search\nLoad the data on VOSviewer"
   }
 ]
