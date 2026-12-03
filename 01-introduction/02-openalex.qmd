@@ -221,7 +221,7 @@ Source. OpenAlex YT Channel
 
 
 
-## [Option 1] Connecting of OpenAlex with VosViewer (via download)
+## [Option 2] Connecting of OpenAlex with VosViewer (via download)
 
 {{< video https://www.youtube.com/embed/k5xtJhVsGxM?si=8KFk0Hs46IlkmbB5 width="1200" height="500" >}}
 

@@ -6,9 +6,9 @@ project:
     browser: true
   #pre-render: R/setup.R
   render:
-    - "*.qmd"
-    - "!02-literature/"
-    - "!seminaire-recherche/"
+    - "01-introduction/"
+    - "02-literature/"
+#    - "!seminaire-recherche/"
 website:
   title: "CI12"
   navbar:

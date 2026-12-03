@@ -4,7 +4,7 @@
     "Repositories": [
       {
         "Name": "CRAN",
-        "URL": "https://pbil.univ-lyon1.fr/CRAN"
+        "URL": "https://cran.rstudio.com"
       }
     ]
   },
@@ -132,7 +132,7 @@
     },
     "bibliometrix": {
       "Package": "bibliometrix",
-      "Version": "5.5.0",
+      "Version": "5.6.0",
       "Source": "Repository",
       "Repository": "CRAN",
       "Requirements": [
@@ -172,7 +172,7 @@
         "visNetwork",
         "xml2"
       ],
-      "Hash": "933c3cb6cf3f388e0928706c1b73e077"
+      "Hash": "453af7fb613c223878a52eff219c26e8"
     },
     "bibliometrixData": {
       "Package": "bibliometrixData",

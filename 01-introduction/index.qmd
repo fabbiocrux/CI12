@@ -906,10 +906,6 @@ van Eck, N.J., Waltman, L., 2010. Software survey: VOSviewer, a computer program
 
 
 
-# Thank you
-
-
-
 # Everything start with a good research question !
 
 ## Everything start with a good research question {background-image="figures/Research-questions.png" background-size="45%" background-position="100% 50%"}
@@ -1009,5 +1005,182 @@ between the building and lighting product manufacturing industries in comparison
 
 
 
-## Thanks for your Atenttion
+
+# Example at ERPI
+
+## Mental model for the research 
+
+![](figures/TD1/Research-conceptualization-00.jpg){width="100" fig-align="center"}
+
+## As Example at ERPI
+
+![](figures/TD1/Research-conceptualization-01.jpg){width="75%" fig-align="center"}
+
+### General Idea
+
+![](figures/Literature-review-01.png){width="75%" fig-align="center"}
+
+### From General Idea → Questions
+
+![](figures/TD1/Ex1.png){width="75%" fig-align="center"}
+
+### From Questions → Concepts
+
+![](figures/TD1/Venn-diagrama-Result.jpg){width="75%" fig-align="center"}
+
+
+### From Concepts → Research question
+
+![](figures/TD1/Research-conceptualization-03.jpg){width="75%" fig-align="center"}
+
+
+### From Concepts → Research question
+
+::: {layout="[50,50]"}
+
+:::{}
+![](figures/TD1/PICOC.png){width="50%" fig-align="center"}
+
+![](figures/TD1/PICOC-02.png){width="80%" fig-align="center"}
+
+:::
+
+:::{}
+![](figures/TD1/PICOC-01.png){width="100%" fig-align="center"}
+
+
+:::
+:::
+
+
+### From Concepts → Research question 
+
+![](figures/TD1/Results-WOS.png){width="100" fig-align="center"}
+
+### From Research question → Bibliometric
+
+#### 1. Performance Analysis
+
+![](figures/TD1/TD-Biblio-performance.png){width="50%" fig-align="center"}
+
+**Document sous ARCHE**
+
+
+::: footer
+**Source**: Donthu, N., Kumar, S., Mukherjee, D., Pandey, N., Lim, W.M., 2021. <br>
+[How to conduct a bibliometric analysis: An overview and guidelines](https://doi.org/10.1016/j.jbusres.2021.04.070). <br>
+Journal of Business Research 133, 285–296. 
+:::
+
+### From Research question → Bibliometric
+
+#### 1. Performance Analysis → Indicateurs sur le publications
+
+::: {layout="[40,60]"}
+:::{}
+![](figures/TD1/Performance-01.png){width="100%" fig-align="center"}
+
+![](figures/TD1/Performance-00.png){width="100%" fig-align="center"}
+:::
+
+![](figures/TD1/Performance-02.png){width="100%" fig-align="center"}
+:::
+
+### From Research question → Bibliometric
+
+#### 1. Performance Analysis → Indicateurs sur les citations
+
+::: {layout="[40,60]"}
+![](figures/TD1/Performance-03.png){width="80%" fig-align="center"}
+
+
+:::{}
+![](figures/TD1/Performance-04.png){width="90%" fig-align="center"}
+
+![](figures/TD1/Performance-05.png){width="90%" fig-align="center"}
+:::
+
+:::
+
+
+
+### From Research question → Bibliometric
+
+#### 1. Performance Analysis → Indicateurs liées aux publications-citations
+
+::: {layout="[40,60]"}
+![](figures/TD1/Performance-06.png){width="100%" fig-align="center"}
+
+:::{}
+![](figures/TD1/Performance-08.png){width="100%" fig-align="center"}
+
+![](figures/TD1/Performance-07.png){width="100%" fig-align="center"}
+:::
+:::
+
+
+
+### From Research question → Bibliometric
+
+#### 2. Cartographie 
+
+![](figures/TD1/TD-Biblio-cartographie.png){width="50%" fig-align="center"}
+
+**Document sous ARCHE**
+
+::: footer
+**Source**: Donthu, N., Kumar, S., Mukherjee, D., Pandey, N., Lim, W.M., 2021. <br>
+[How to conduct a bibliometric analysis: An overview and guidelines](https://doi.org/10.1016/j.jbusres.2021.04.070). <br>
+Journal of Business Research 133, 285–296. 
+:::
+
+
+### From Research question → Bibliometric
+
+#### 2. Cartographie → Analyse des Co-auteurs
+
+**Results de VOSviewer**
+
+![](figures/TD1/Organizations.png){width="50%" fig-align="center"}
+
+
+### From Research question → Bibliometric
+#### 2. Cartographie → Analyse des Co-auteurs
+
+**Results de VOSviewer**
+
+![](figures/TD1/Keywords.png){width="50%" fig-align="center"}
+
+
+
+
+### From Research question → Bibliometric
+
+**3D-Printing Based Distributed Plastic Recycling: A Conceptual Model for Closed-Loop Supply Chain Design**
+
+
+::: {layout="[25,25,25,25]"}
+![](figures/TD1/Pavlo1.png){width="100%" fig-align="center"}
+
+![](figures/TD1/Pavlo2.png){width="100%" fig-align="center"}
+
+![](figures/TD1/Pavlo3.png){width="100%" fig-align="center"}
+
+![](figures/TD1/Pavlo4.png){width="100%" fig-align="center"}
+:::
+
+
+
+::: footer
+**Source**: Pavlo, S., Fabio, C., Hakim, B., Mauricio, C., 2018. <br>
+[3D-Printing Based Distributed Plastic Recycling: A Conceptual Model for Closed-Loop Supply Chain Design](https://doi.org/10.1109/ICE.2018.8436296), 
+<br>in: 2018 IEEE International Conference on Engineering, Technology and Innovation (ICE/ITMC). IEEE, pp. 1–8. 
+:::
+
+
+## The research process
+
+![](figures/Module-CI12.jpg){width="75%" fig-align="center"}
+
+
 

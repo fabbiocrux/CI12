@@ -72,153 +72,24 @@ library(countdown)
 
 # Where are we ?
 
-## Mental model for the research 
+## Where are we ?
+
+![](figures/Module-CI12.jpg){width="75%" fig-align="center"}
+
+## Where are we ?
 
 ![](figures/TD1/Research-conceptualization-00.jpg){width="100" fig-align="center"}
 
-## As Example at ERPI
+## Where are we ? → Bibliometric mapping
 
-![](figures/TD1/Research-conceptualization-01.jpg){width="75%" fig-align="center"}
-
-### General Idea
-
-![](figures/Literature-review-01.png){width="75%" fig-align="center"}
-
-### From General Idea → Questions
-
-![](figures/TD1/Ex1.png){width="75%" fig-align="center"}
-
-### From Questions → Concepts
-
-![](figures/TD1/Venn-diagrama-Result.jpg){width="75%" fig-align="center"}
-
-
-### From Concepts → Research question
-
-![](figures/TD1/Research-conceptualization-03.jpg){width="75%" fig-align="center"}
-
-
-### From Concepts → Research question
-
-::: {layout="[50,50]"}
-
-:::{}
-![](figures/TD1/PICOC.png){width="50%" fig-align="center"}
-
-![](figures/TD1/PICOC-02.png){width="80%" fig-align="center"}
-
-:::
-
-:::{}
-![](figures/TD1/PICOC-01.png){width="100%" fig-align="center"}
-
-
-:::
-:::
-
-
-### From Concepts → Research question 
-
-![](figures/TD1/Results-WOS.png){width="100" fig-align="center"}
-
-### From Research question → Bibliometric
-
-#### 1. Performance Analysis
-
-![](figures/TD1/TD-Biblio-performance.png){width="50%" fig-align="center"}
-
-**Document sous ARCHE**
-
-
-::: footer
-**Source**: Donthu, N., Kumar, S., Mukherjee, D., Pandey, N., Lim, W.M., 2021. <br>
-[How to conduct a bibliometric analysis: An overview and guidelines](https://doi.org/10.1016/j.jbusres.2021.04.070). <br>
-Journal of Business Research 133, 285–296. 
-:::
-
-### From Research question → Bibliometric
-
-#### 1. Performance Analysis → Indicateurs sur le publications
-
-::: {layout="[40,60]"}
-:::{}
-![](figures/TD1/Performance-01.png){width="100%" fig-align="center"}
-
-![](figures/TD1/Performance-00.png){width="100%" fig-align="center"}
-:::
-
-![](figures/TD1/Performance-02.png){width="100%" fig-align="center"}
-:::
-
-### From Research question → Bibliometric
-
-#### 1. Performance Analysis → Indicateurs sur les citations
-
-::: {layout="[40,60]"}
-![](figures/TD1/Performance-03.png){width="80%" fig-align="center"}
-
-
-:::{}
-![](figures/TD1/Performance-04.png){width="90%" fig-align="center"}
-
-![](figures/TD1/Performance-05.png){width="90%" fig-align="center"}
-:::
-
-:::
-
-
-
-### From Research question → Bibliometric
-
-#### 1. Performance Analysis → Indicateurs liées aux publications-citations
-
-::: {layout="[40,60]"}
-![](figures/TD1/Performance-06.png){width="100%" fig-align="center"}
-
-:::{}
-![](figures/TD1/Performance-08.png){width="100%" fig-align="center"}
-
-![](figures/TD1/Performance-07.png){width="100%" fig-align="center"}
-:::
-:::
-
-
-
-### From Research question → Bibliometric
-
-#### 2. Cartographie 
-
-![](figures/TD1/TD-Biblio-cartographie.png){width="50%" fig-align="center"}
-
-**Document sous ARCHE**
-
-::: footer
-**Source**: Donthu, N., Kumar, S., Mukherjee, D., Pandey, N., Lim, W.M., 2021. <br>
-[How to conduct a bibliometric analysis: An overview and guidelines](https://doi.org/10.1016/j.jbusres.2021.04.070). <br>
-Journal of Business Research 133, 285–296. 
-:::
-
-
-### From Research question → Bibliometric
-
-#### 2. Cartographie → Analyse des Co-auteurs
-
-**Results de VOSviewer**
-
-![](figures/TD1/Organizations.png){width="50%" fig-align="center"}
-
-
-### From Research question → Bibliometric
-#### 2. Cartographie → Analyse des Co-auteurs
-
-**Results de VOSviewer**
+**VOSviewer**
 
 ![](figures/TD1/Keywords.png){width="50%" fig-align="center"}
 
 
 
 
-### From Research question → Bibliometric
+### From Research question → Scientific Article
 
 **3D-Printing Based Distributed Plastic Recycling: A Conceptual Model for Closed-Loop Supply Chain Design**
 
@@ -242,10 +113,227 @@ Journal of Business Research 133, 285–296.
 :::
 
 
-## The research process
 
-![](figures/Module-CI12.jpg){width="75%" fig-align="center"}
 
+
+
+## Goal of the Day
+
+::: {.r-fit-text}
+Write your own funding proposal with science-based evidence
+:::
+
+
+## Goal of the Day
+
+
+
+::: columns
+::: {.column width="30%"}
+
+**OpenAlex + Bibliometrix**
+
+✅ Select at least 10 important papers
+
+![](figures/openalex.png){width="90%" fig-align="center"}
+
+
+![](figures/bibliometrix-02.png){width="90%" fig-align="center"}
+:::
+
+
+::: {.column width="30%"}
+
+**Abstract**
+
+✅ Analyse 5 paper's abstract
+
+![](figures/Paper-Ferney-01.jpg){width="90%" fig-align="center"}
+
+✅ full paper analysis of Articles 3 articles
+
+![](figures/Paper-Alex-02.png){width="90%" fig-align="center"}
+
+:::
+
+::: {.column width="30%"}
+
+**Writing your own Funding proposal**
+
+
+
+:::
+:::
+
+
+
+
+
+
+## Bibliometrix software 
+
+*An open-source tool for executing a comprehensive science mapping analysis of scientific literature*
+
+![](figures/rstudio/run2.png){fig-align="center"}
+
+[https://www.bibliometrix.org/home/](https://www.bibliometrix.org/home/)
+
+##  Bibliometrix: Official documentation
+
+`https://bibliometrix.org/ > Tutorials > Biblioshiny`
+
+::: columns
+::: {.column width="30%"}
+
+
+![](figures/bibliometrix-tutorial-01.png){width="90%" fig-align="center"}
+
+[**Introduction**](https://bibliometrix.org/biblioshiny/biblioshiny1.html)
+:::
+
+::: {.column width="30%"}
+
+![](figures/bibliometrix-tutorial-02.png){width="90%" fig-align="center"}
+
+[**Medium:** Focus on Domain](https://bibliometrix.org/biblioshiny/biblioshiny2.html)
+:::
+
+::: {.column width="30%"}
+
+![](figures/bibliometrix-tutorial-03.png){width="90%" fig-align="center"}
+
+[**Advanced:** Knowledge synthesis](https://bibliometrix.org/biblioshiny/biblioshiny3.html)
+
+:::
+:::
+
+
+
+##  Zotero: Bibliographic Management 
+
+## Research reference managers (Mendeley, Zotero)
+
+- Allows you to organize, collaborate, discover, and to cite as you write 
+
+![](figures/References-00.png)
+
+## Research reference managers (Mendeley, Zotero)
+
+- Allows you to organize, collaborate, discover, and to cite as you write 
+
+![](figures/References-01.png)
+
+
+💡 **Recomendation: https://www.zotero.org/**
+
+
+## Zotero Extension
+
+You can install the (Chrome / Mozilla) extension:
+
+![](figures/Zotero-extension.png)
+
+## Zotero Tip Login
+
+💡 [Tip: https://bu.univ-lorraine.fr/ressources-en-ligne/trucs-et-astuces](https://bu.univ-lorraine.fr/ressources-en-ligne/trucs-et-astuces)
+
+![](figures/tip.png)
+
+
+
+
+
+
+
+
+
+# Structure of a Scientific Paper
+
+## The scientific history 
+
+![](figures/montagnes2022-1.jpg)
+
+
+:::aside
+Source: 1. Montagnes, D. J. S., Montagnes, E. I. & Yang, Z. Finding your scientific story by writing backwards. Mar Life Sci Technol 4, 1–9 (2022).
+:::  
+
+
+
+## The scientific history
+
+![](figures/montagnes2022.jpg)
+
+
+:::aside
+Source: 1. Montagnes, D. J. S., Montagnes, E. I. & Yang, Z. Finding your scientific story by writing backwards. Mar Life Sci Technol 4, 1–9 (2022).
+:::
+
+
+
+
+
+
+## Abstract {background-image="figures/Structuration-abstract.png" background-size="30%" background-position="90% 50%" }
+
+Example of Nature:
+
+
+![](figures/Abstract-nature.png)
+
+
+
+
+## Introduction {background-image="figures/Structuration-introduction.png" background-size="30%" background-position="90% 50%" }
+
+
+
+::: columns
+::: {.column width="50%"}
+
+- 1er Paragraphe: établir le contexte, introduire le sujet. Il doit établir l’importance du sujet de recherche 
+- 2ème : établir un lien avec la littérature existante 
+- 3ème : établir clairement le “Gap to be filled”
+- 4émé Expliquer comment on a traité le sujet 
+- 5èmé :“Annoncer la couleur” des résultats
+- Enfin : Décrire la structure de l’article 
+
+
+:::
+
+::: {.column width="30%"}
+
+:::
+:::
+
+
+
+## Methodology {background-image="figures/Structuration-methodology.png" background-size="30%" background-position="90% 50%" }
+
+
+![](figures/Structuration-methodology-1.png)
+
+
+## Results {background-image="figures/Structuration-results.png" background-size="30%" background-position="90% 50%" }
+
+![](figures/Structuration-results-1.png)
+
+
+
+
+## Discussion & Conclusions {background-image="figures/Structuration-discussion.png" background-size="30%" background-position="90% 50%" }
+
+
+![](figures/Structuration-discussion-1.png){width=30%}
+
+
+## The scientific history
+
+![](figures/montagnes2022.jpg)
+
+:::aside
+Source: 1. Montagnes, D. J. S., Montagnes, E. I. & Yang, Z. Finding your scientific story by writing backwards. Mar Life Sci Technol 4, 1–9 (2022).
+:::
 
 
 # How to read an Article ? {.center}
@@ -263,6 +351,7 @@ Let's do step by step analysis ...
 1. Journal : [**Journal of Bussiness Research**](https://www.sciencedirect.com/journal/journal-of-business-research)
 1. Published : 2021
 1. [**Citations**](https://www-sciencedirect-com.bases-doc.univ-lorraine.fr/science/article/pii/S0148296321003155?via%3Dihub#section-cited-by)
+
 
 
 ## How to read an Article ? 
@@ -890,94 +979,6 @@ We don't sell products!! .. We sell **Gaps**!
 
 
 
-
-# Structuring your paper
-
-## The scientific history 
-
-![](figures/montagnes2022-1.jpg)
-
-
-:::aside
-Source: 1. Montagnes, D. J. S., Montagnes, E. I. & Yang, Z. Finding your scientific story by writing backwards. Mar Life Sci Technol 4, 1–9 (2022).
-:::  
-
-
-
-## The scientific history
-
-![](figures/montagnes2022.jpg)
-
-
-:::aside
-Source: 1. Montagnes, D. J. S., Montagnes, E. I. & Yang, Z. Finding your scientific story by writing backwards. Mar Life Sci Technol 4, 1–9 (2022).
-:::
-
-
-
-
-
-
-## Abstract {background-image="figures/Structuration-abstract.png" background-size="30%" background-position="90% 50%" }
-
-Example of Nature:
-
-
-![](figures/Abstract-nature.png)
-
-
-
-
-## Introduction {background-image="figures/Structuration-introduction.png" background-size="30%" background-position="90% 50%" }
-
-
-
-::: columns
-::: {.column width="50%"}
-
-- 1er Paragraphe: établir le contexte, introduire le sujet. Il doit établir l’importance du sujet de recherche 
-- 2ème : établir un lien avec la littérature existante 
-- 3ème : établir clairement le “Gap to be filled”
-- 4émé Expliquer comment on a traité le sujet 
-- 5èmé :“Annoncer la couleur” des résultats
-- Enfin : Décrire la structure de l’article 
-
-
-:::
-
-::: {.column width="30%"}
-
-:::
-:::
-
-
-
-## Methodology {background-image="figures/Structuration-methodology.png" background-size="30%" background-position="90% 50%" }
-
-
-![](figures/Structuration-methodology-1.png)
-
-
-## Results {background-image="figures/Structuration-results.png" background-size="30%" background-position="90% 50%" }
-
-![](figures/Structuration-results-1.png)
-
-
-
-
-## Discussion & Conclusions {background-image="figures/Structuration-discussion.png" background-size="30%" background-position="90% 50%" }
-
-
-![](figures/Structuration-discussion-1.png){width=30%}
-
-
-## The scientific history
-
-![](figures/montagnes2022.jpg)
-
-:::aside
-Source: 1. Montagnes, D. J. S., Montagnes, E. I. & Yang, Z. Finding your scientific story by writing backwards. Mar Life Sci Technol 4, 1–9 (2022).
-:::
 
 
 ## Some web ressources for writing
