@@ -1,0 +1,10 @@
+\newcommand{\drawpagegrid}{%
+  \begin{tikzpicture}[remember picture, overlay]
+    % Minor grid (every 2mm)
+    \draw[step=2mm, gray!20, very thin] 
+      (current page.south west) grid (current page.north east);
+    % Major grid (every 10mm)
+    \draw[step=10mm, gray!50, thin] 
+      (current page.south west) grid (current page.north east);
+  \end{tikzpicture}%
+}

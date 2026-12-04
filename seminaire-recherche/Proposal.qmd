@@ -1,0 +1,100 @@
+---
+lang: fr
+title: Proposition d’un projet scientifique en vue de recherche de financement
+#subtitle: "Module CI12: Recherche Developpement et Innovation \\newline UE 1053: Paradigme et Méthodologie de Recherche en Innovation"
+#abstract-title: 'Objectif'
+#abstract: "Concevoir et fabriquer un objet totem unique à l'aide de techniques de dessin à la main et de conception assistée par ordinateur, puis fabriquer un moule à l'aide de la découpe laser pour être utilisé avec la machine Holipresse."
+format:
+  #html: default
+  pdf:
+    #documentclass: article
+    block-headings: false
+    toc: false 
+    geometry:
+     - top=25mm
+     - left=20mm
+     - bottom=25mm
+     - right=20mm     
+    number-sections: true
+    colorlinks: true     
+    highlight-style: github
+    keep-tex: false
+    template-partials: 
+     - ../assets/before-body.tex      
+    include-in-header:    
+      - text: |
+          \usepackage{tikz}
+          \usepackage{fancyhdr}
+          \pagestyle{fancy}          
+          \fancyhead[R]{ENSGSI - 2026/2027}
+          \fancyhead[C]{Recherche, Innovation et Développement}
+          \fancyhead[L]{\includegraphics[width=2cm]{../assets/img/ENSGSI.png}}          
+          \fancyfoot[L]{\footnotesize Document rédigé par Fabio CRUZ. Version \today}
+          \fancyfoot[C]{\thepage}
+          \fancyfoot[R]{ENSGSI}
+          \renewcommand{\footrulewidth}{0.3pt}% default is 0pt  
+          
+      - file: paquetes.tex         
+#filters:
+#   - latex-environment
+#environments: [description]  
+#commands: [item]
+TD2: true
+filters:
+  - highlight-text
+---
+
+
+
+::: {.callout-note}
+## But
+En 1 page, proposez un projet de recherche pour participer à un AAP (i.e. Appel à Projets Générique de l’ANR [^1] ) Agence Nationale de la Recherche. 
+Il doit contenir les points suivants : 
+
+- Objectifs du projet et hypothèses de recherche ; 
+- Positionnement du projet au regard de l’état de l’art ; 
+- Valeur ajoutée en termes de contribution scientifique, au regard de l’objet d’étude, de la problématique de recherche et de la méthodologie ; valeur ajoutée en termes de production de connaissances 
+
+
+
+:::
+
+
+
+## Charte d'usage IA
+
+1.	**Moi d'abord** : je réponds sans IA avant de la consulter, et ma première version reste dans le rendu.
+2.	**Pas de copier-coller** : aucune phrase de l'IA ne figure telle quelle dans mes réponses.
+3.	**Tout se vérifie** : chaque référence, chiffre ou affirmation de l'IA est contrôlé dans la base ou l'article. Une référence introuvable est signalée comme erreur.
+4.	**Traçabilité** : je fournis le journal de mes conversations et je déclare mon usage.
+5.	**Confidentialité** : je ne colle ni données personnelles, ni informations confidentielles de mon entreprise de stage, ni PDF sous licence dans un outil non autorisé par l'école.
+
+## Déclaration d'usage 
+
+**Outil(s) utilisé(s)** : 
+[…]. Phases concernées : […]. Nombre de remarques acceptées / rejetées : […]. Je certifie que les textes de ce rendu sont de ma rédaction.
+
+
+\newpage
+
+
+\begin{Form}
+
+\begin{tabular}{l l}
+   \TextField[width=10cm]{ACRONYME: } & \TextField[width=3cm]{Durée: }:   \\
+   \TextField[width=10cm]{Titre du Projet:} & \TextField[width=3cm]{Budget: }:    \\
+
+\midrule
+
+
+
+\bottomrule    
+\end{tabular}
+\end{Form}
+
+
+\drawpagegrid
+
+
+
+[^1]: Voir   [https://anr.fr/fr/detail/call/aapg-appel-a-projets-generique-2027/](https://anr.fr/fr/detail/call/aapg-appel-a-projets-generique-2027/)
